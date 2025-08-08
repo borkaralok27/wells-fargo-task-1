@@ -16,6 +16,4 @@ To design a scalable and relational data model that meets the requirements of fi
 
 ## 📎 Diagram
 
-![ERD](./erd.png)
-
 dbdiagram.io
